@@ -22,11 +22,9 @@ I publish weekly across five sites — each focused on a different domain I work
 
 ## Recent Articles
 
-- [Data Product Governance: Why AI Speed Fails Teams](https://davidohnstad.com/data-product-governance-why-ai-speed-fails-teams-3/) — *Data Product Management*
-- [Data Product Governance: Why AI Speed Fails Teams](https://davidohnstad.com/data-product-governance-why-ai-speed-fails-teams-2/) — *Data Product Management*
-- [Data Product Governance: Why AI Speed Fails Teams](https://davidohnstad.com/data-product-governance-why-ai-speed-fails-teams/) — *Data Product Management*
-- [Superior Hiking Trail: A Frost-Bitten Lutsen Loop Trek](https://davidohnstadminnesota.com/superior-hiking-trail-lutsen-loop/) — *Minnesota Outdoors & Adventure*
-- [Winter Woodworking Shop Setup: Tips for Cold Weather](https://david-ohnstad.com/winter-woodworking-shop-setup-cold-weather/) — *Woodworking & Making*
+- [Woodshop Dust Collection: Upgrading to a 12-Inch Cyclone](https://david-ohnstad.com/woodshop-dust-collection-12-inch-cyclone-3/) — *Woodworking & Making*
+- [Woodshop Dust Collection: Upgrading to a 12-Inch Cyclone](https://david-ohnstad.com/woodshop-dust-collection-12-inch-cyclone-2/) — *Woodworking & Making*
+- [Woodshop Dust Collection: Upgrading to a 12-Inch Cyclone](https://david-ohnstad.com/woodshop-dust-collection-12-inch-cyclone/) — *Woodworking & Making*
 
 ---
 
