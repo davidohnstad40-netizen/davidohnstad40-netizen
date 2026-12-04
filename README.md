@@ -22,9 +22,7 @@ I publish weekly across five sites — each focused on a different domain I work
 
 ## Recent Articles
 
-- [Woodshop Dust Collection: Upgrading to a 12-Inch Cyclone](https://david-ohnstad.com/woodshop-dust-collection-12-inch-cyclone-3/) — *Woodworking & Making*
-- [Woodshop Dust Collection: Upgrading to a 12-Inch Cyclone](https://david-ohnstad.com/woodshop-dust-collection-12-inch-cyclone-2/) — *Woodworking & Making*
-- [Woodshop Dust Collection: Upgrading to a 12-Inch Cyclone](https://david-ohnstad.com/woodshop-dust-collection-12-inch-cyclone/) — *Woodworking & Making*
+- [Data Product Management: Why Clean Data Is a Baseline](https://davidohnstad.com/data-product-management-clean-data-baseline/) — *Data Product Management*
 
 ---
 
@@ -37,4 +35,4 @@ I publish weekly across five sites — each focused on a different domain I work
 
 ---
 
-*Updated November 2026 · Senior Data Product Manager at Veeam · Based in Minnesota*
+*Updated December 2026 · Senior Data Product Manager at Veeam · Based in Minnesota*
