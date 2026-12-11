@@ -22,7 +22,9 @@ I publish weekly across five sites — each focused on a different domain I work
 
 ## Recent Articles
 
-- [Data Product Management: Why Clean Data Is a Baseline](https://davidohnstad.com/data-product-management-clean-data-baseline/) — *Data Product Management*
+- [Data Product Management in 2026: Why Most Products Fail](https://davidohnstad.com/state-of-data-product-management-2026/) — *Data Product Management*
+- [Superior Hiking Trail: Tettegouche Fall Hike Guide](https://davidohnstadminnesota.com/superior-hiking-trail-tettegouche-stretch/) — *Minnesota Outdoors & Adventure*
+- [Mentorship Feedback Loops: Fixing Broken Career Growth](https://davidohnstad.info/mentorship-feedback-loops-fixing-broken-career-growth/) — *Leadership, Mentorship & Career Development*
 
 ---
 
