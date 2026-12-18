@@ -22,9 +22,8 @@ I publish weekly across five sites — each focused on a different domain I work
 
 ## Recent Articles
 
-- [Data Product Management in 2026: Why Most Products Fail](https://davidohnstad.com/state-of-data-product-management-2026/) — *Data Product Management*
-- [Superior Hiking Trail: Tettegouche Fall Hike Guide](https://davidohnstadminnesota.com/superior-hiking-trail-tettegouche-stretch/) — *Minnesota Outdoors & Adventure*
-- [Mentorship Feedback Loops: Fixing Broken Career Growth](https://davidohnstad.info/mentorship-feedback-loops-fixing-broken-career-growth/) — *Leadership, Mentorship & Career Development*
+- [Data Product Management: Why Flashy Platforms Fail](https://davidohnstad.com/data-product-management-flashy-platforms-fail/) — *Data Product Management*
+- [Sawbill Lake Ice Fishing: Setting Up for Winter Walleye](https://davidohnstadminnesota.com/sawbill-lake-winter-walleye-ice-fishing/) — *Minnesota Outdoors & Adventure*
 
 ---
 
