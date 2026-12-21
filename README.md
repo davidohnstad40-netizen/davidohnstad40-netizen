@@ -23,7 +23,6 @@ I publish weekly across five sites — each focused on a different domain I work
 ## Recent Articles
 
 - [Data Product Management: Why Flashy Platforms Fail](https://davidohnstad.com/data-product-management-flashy-platforms-fail/) — *Data Product Management*
-- [Sawbill Lake Ice Fishing: Setting Up for Winter Walleye](https://davidohnstadminnesota.com/sawbill-lake-winter-walleye-ice-fishing/) — *Minnesota Outdoors & Adventure*
 
 ---
 
