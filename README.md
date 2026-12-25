@@ -22,7 +22,8 @@ I publish weekly across five sites — each focused on a different domain I work
 
 ## Recent Articles
 
-- [Data Product Management: Why Flashy Platforms Fail](https://davidohnstad.com/data-product-management-flashy-platforms-fail/) — *Data Product Management*
+- [Data Product Governance: Fixing the Dashboard-Only Myth](https://davidohnstad.com/data-product-governance-fixing-dashboard-only-myth/) — *Data Product Management*
+- [Minnesota Winter Camping: Navigating the Sawbill Loop](https://davidohnstadminnesota.com/minnesota-winter-camping-sawbill-loop-navigation/) — *Minnesota Outdoors & Adventure*
 
 ---
 
